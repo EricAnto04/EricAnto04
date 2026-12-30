@@ -14,3 +14,5 @@ I'm a 1st-year **Electrical and Electronics Engineering (VLSI)** student at **SR
 - Verilog HDL
 - Icarus Verilog & GTKWave / EDA Playground
 - Git & GitHub
+### Connect
+- [LinkedIn](https://www.linkedin.com/in/eric-anto-492aa9381/)

@@ -1,6 +1,6 @@
 # Hi, I'm Eric
 
-I'm a 1st-year **Electrical and Electronics Engineering (VLSI)** student at **SRM Institute of Science and Technology, Kattankulathur**. I'm building my foundation in digital electronics, Verilog HDL, and RTL design through hands-on starter projects.
+I'm focused on **EE VLSI** at **SRM Institute of Science and Technology, Kattankulathur**, building my foundation in digital electronics, Verilog HDL, and RTL design through hands-on projects.
 
 ### Focus Areas
 - Digital Design & Combinational/Sequential Logic

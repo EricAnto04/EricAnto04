@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Eric
 
-<!--
-**EricAnto04/EricAnto04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 1st-year **Electrical and Electronics Engineering (VLSI)** student at **SRM Institute of Science and Technology, Kattankulathur**. I'm building my foundation in digital electronics, Verilog HDL, and RTL design through hands-on starter projects.
 
-Here are some ideas to get you started:
+### Focus Areas
+- Digital Design & Combinational/Sequential Logic
+- Verilog HDL & RTL Modeling
+- Simulation & Testbench Verification
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Project
+- **[4-Bit Ripple Carry Adder (Verilog)](https://github.com/EricAnto04/4bit-ripple-carry-adder-verilog)** — A hierarchical 4-bit ripple carry adder built from four 1-bit full adders using basic logic gates, complete with a simulation testbench.
+
+### Learning Tools
+- Verilog HDL
+- Icarus Verilog & GTKWave / EDA Playground
+- Git & GitHub
